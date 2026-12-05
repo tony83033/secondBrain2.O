@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Want to learn.md",
+                "file": "Bug Hunting/API_PENTESTING/Tools.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Want to learn"
+              "title": "Tools"
             }
           },
           {
@@ -312,15 +312,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5b48555f315e3ae0",
+  "active": "38cd62b38a1dc6d6",
   "lastOpenFiles": [
+    "Want to learn.md",
+    "Bug Hunting/API_PENTESTING/Tools.md",
     "Bug Hunting/API_PENTESTING",
     "Node_javascript/Difference Between CJS and MJS Modules System.md",
     "Web3/The web3.md",
     "Node_javascript",
     "Resources/Books/Nationalism/Nationalism by Rabindranath by tagore.md",
     "Web3",
-    "Want to learn.md",
     "Resources/Books/Nationalism",
     "Projects/A2APyament/x402 protocol.md",
     "Projects/A2APyament",
@@ -349,7 +350,6 @@
     "DSA/SlidingWindow",
     "DSA",
     "Resources/Articles/Tech/DB",
-    "Resources/Articles/Tech",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
