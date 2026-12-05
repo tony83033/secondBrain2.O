@@ -312,8 +312,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "38cd62b38a1dc6d6",
+  "active": "5b48555f315e3ae0",
   "lastOpenFiles": [
+    "Bug Hunting/API_PENTESTING",
     "Node_javascript/Difference Between CJS and MJS Modules System.md",
     "Web3/The web3.md",
     "Node_javascript",
@@ -345,7 +346,6 @@
     "Resources/Books/Tech/DesignDistributedSystem/Design Distributed Systems2.md",
     "Resources/Books/Tech/DesignDistributedSystem/Design Distributed Systems1.md",
     "Resources/Books/Tech/Redis internals/How event loop works.md",
-    "Projects/Active/checkoutOs/Status.md",
     "DSA/SlidingWindow",
     "DSA",
     "Resources/Articles/Tech/DB",
